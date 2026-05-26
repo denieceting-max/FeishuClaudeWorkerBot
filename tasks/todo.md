@@ -24,7 +24,7 @@
 - [x] 补充给 Mac 端 Codex 使用的提示词
 - [x] 检查敏感文件不会进入代码包
 - [x] 完成本地构建验证
-- [ ] 初始化本地 Git 仓库并提交
+- [x] 初始化本地 Git 仓库并提交
 - [ ] 等待用户明确授权后推送到 GitHub
 
 ## 当前说明
@@ -55,3 +55,6 @@
 - 已运行 `npm run build`，结果通过。
 - 已运行 `npm test`，Vitest 因当前仓库没有测试文件返回 `No test files found`，不是业务用例失败。
 - 已检查敏感字段，仓库内未发现真实 access token、app secret 或 API key。
+- 已初始化本地 Git 仓库，当前分支为 `main`。
+- 已完成本地提交：`6b9aee1 Initial Feishu Claude bridge package`。
+- 当前尚未配置 GitHub 远程地址，也尚未执行 `git push`。
