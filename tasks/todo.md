@@ -25,7 +25,7 @@
 - [x] 检查敏感文件不会进入代码包
 - [x] 完成本地构建验证
 - [x] 初始化本地 Git 仓库并提交
-- [ ] 等待用户明确授权后推送到 GitHub
+- [ ] 等待网络可用后推送到 GitHub
 
 ## 当前说明
 - 新主线项目目标：飞书 / Lark 消息桥接到本地 `claude` CLI，而不是 Cloudflare Workers 云端问答机器人。
@@ -57,4 +57,6 @@
 - 已检查敏感字段，仓库内未发现真实 access token、app secret 或 API key。
 - 已初始化本地 Git 仓库，当前分支为 `main`。
 - 已完成本地提交：`6b9aee1 Initial Feishu Claude bridge package`。
-- 当前尚未配置 GitHub 远程地址，也尚未执行 `git push`。
+- 已配置 GitHub 远程地址：`https://github.com/denieceting-max/FeishuClaudeWorkerBot.git`。
+- 用户已明确授权执行 `git push`。
+- 已尝试执行 `git push -u origin main`，失败原因是当前环境无法连接 `github.com:443`，本地提交和远程配置仍然保留。
